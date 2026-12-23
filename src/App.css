@@ -1059,7 +1059,7 @@ h1 em {
 :root[data-theme='dark'] .portrait-caption,
 :root[data-theme='dark'] .profile-card,
 :root[data-theme='dark'] .contact-card {
-  background-color: #111827;
+  background-color: #241016;
 }
 
 :root[data-theme='dark'] .publication-number {
@@ -1705,6 +1705,27 @@ h1 em {
 :root:not([data-theme='dark']) .availability-dot {
   background: #922e48;
   box-shadow: 0 0 0 5px rgba(146, 46, 72, 0.12);
+}
+
+:root[data-theme='dark'] .profile-card,
+:root:not([data-theme='dark']) .profile-card {
+  background: linear-gradient(135deg, #301018 0%, #65172a 58%, #7a2338 100%);
+  border-left: 0;
+  color: #fff5f7;
+}
+
+:root[data-theme='dark'] .profile-card strong,
+:root[data-theme='dark'] .profile-card p,
+:root[data-theme='dark'] .profile-card span,
+:root:not([data-theme='dark']) .profile-card strong,
+:root:not([data-theme='dark']) .profile-card p,
+:root:not([data-theme='dark']) .profile-card span {
+  color: #fff5f7;
+}
+
+:root[data-theme='dark'] .profile-card svg,
+:root:not([data-theme='dark']) .profile-card svg {
+  color: #f1c4cb;
 }
 
 /* Refined image treatment */
