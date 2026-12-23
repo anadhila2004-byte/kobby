@@ -1,4 +1,4 @@
-import { CalendarDays, ChevronRight } from 'lucide-react'
+import { CalendarDays } from 'lucide-react'
 
 const roles = [
   {
@@ -6,38 +6,24 @@ const roles = [
     organisation: 'Databank Financial Services Limited',
     location: 'Accra',
     role: 'Paralegal / Law School Intern',
-    points: [
-      'Reviewed commercial contracts and performed due diligence checks.',
-      'Drafted legal processes in response to court orders.',
-      'Maintained compliance calendars and supported SEC regulatory adherence.',
-    ],
   },
   {
     period: 'Jan 2025 – Sep 2025',
     organisation: 'De Medeiros and Associates Law Firm',
     location: 'Accra',
     role: 'Legal Intern',
-    points: ['Conducted legal research in labour, land and company law to support firm matters.'],
   },
   {
     period: 'Oct 2022 – Dec 2023',
     organisation: 'Darko, Kelly Delata & Associates',
     location: 'Accra',
     role: 'Legal Intern',
-    points: [
-      'Drafted legal documents and researched relevant law for case preparation.',
-      'Welcomed clients and scheduled meetings.',
-    ],
   },
   {
     period: 'Sep 2021 – Dec 2021',
     organisation: 'Libran Consults Law Firm',
     location: 'Central Region',
     role: 'Legal Intern',
-    points: [
-      'Researched contract, constitutional and company law.',
-      'Handled legal drafting and office administration.',
-    ],
   },
 ]
 
@@ -61,11 +47,6 @@ export default function Experience() {
                 </div>
                 <span>{item.location}</span>
               </div>
-              <ul>
-                {item.points.map((point) => (
-                  <li key={point}><ChevronRight size={15} /> {point}</li>
-                ))}
-              </ul>
             </div>
           </article>
         ))}
